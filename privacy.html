@@ -25,6 +25,8 @@
     <h2>What the extension reads</h2>
     <p>On supported Amazon.com search pages, KDP Pulse reads the current query and visible listing information, such as titles, prices, book identifiers and review counts. It uses these details to show badges, calculate estimates and summarize the results. It does not read your order history or sign-in credentials.</p>
 
+    <p>On Polar checkout, KDP Pulse looks for a displayed KDP Pulse license key on a purchase confirmation and sends it to Polar for activation. It does not collect payment details. The Paste button in the extension reads your clipboard only when clicked and uses it only if it contains a KDP Pulse key.</p>
+
     <h2>What stays on your device</h2>
     <p>Chrome’s local extension storage holds cached book details by Amazon identifier. Entries are reused for up to 24 hours and the cache is limited to 500 books. If Amazon blocks a request, Chrome session storage holds a temporary page identifier so the extension can pause further requests for that page. KDP Pulse calculates royalties locally. If you choose to export, Chrome saves the CSV on your device.</p>
     <p>For Pro, Chrome also stores your license key, activation ID, status and last successful check time. The key stays on this device until you replace it, Polar rejects it or you remove the extension. KDP Pulse does not sync this information across devices.</p>
