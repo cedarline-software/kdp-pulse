@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <title>Privacy policy · KDP Pulse</title>
+  <meta name="description" content="What KDP Pulse stores on your device, what it sends to Amazon and Polar, and how to remove your data.">
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="index.html"><img src="icon.svg" width="36" height="36" alt=""> KDP Pulse</a>
+    <nav aria-label="Main">
+      <a href="index.html#plans">Pricing</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </header>
+  <main class="policy wrap">
+    <p class="eyebrow">KDP Pulse · Version 1.0.0</p>
+    <h1>Privacy policy</h1>
+    <p class="intro">KDP Pulse processes book research in your browser. KDP Pulse has no analytics, advertising trackers or developer-operated data server. We do not sell your data.</p>
+
+    <h2>What the extension reads</h2>
+    <p>On supported Amazon.com search pages, KDP Pulse reads the current query and visible listing information, such as titles, prices, book identifiers and review counts. It uses these details to show badges, calculate estimates and summarize the results. It does not read your order history or sign-in credentials.</p>
+
+    <h2>What stays on your device</h2>
+    <p>Chrome’s local extension storage holds cached book details by Amazon identifier. Entries are reused for up to 24 hours and the cache is limited to 500 books. If Amazon blocks a request, Chrome session storage holds a temporary page identifier so the extension can pause further requests for that page. KDP Pulse calculates royalties locally. If you choose to export, Chrome saves the CSV on your device.</p>
+    <p>For Pro, Chrome also stores your license key, activation ID, status and last successful check time. The key stays on this device until you replace it, Polar rejects it or you remove the extension. KDP Pulse does not sync this information across devices.</p>
+
+    <h2>When the extension connects to other services</h2>
+    <p><b>Amazon.</b> To fetch ranks and publication details, KDP Pulse requests public book pages from www.amazon.com using the book identifiers. When you start a keyword search, it sends your seed phrase and letter variations to completion.amazon.com for suggestions. Opening a result takes you to Amazon.</p>
+    <p><b>Polar.</b> When you activate Pro, KDP Pulse sends your license key, the seller’s organization ID and a generic Chrome label to api.polar.sh. It checks the key again on use after seven days, including the activation ID and Pro benefit ID. If the service is temporarily unreachable, the extension can keep Pro available for up to seven more days. It discards customer details returned with the response. KDP Pulse sends no book research to Polar.</p>
+    <p>These services receive normal connection information such as your IP address. Polar is the merchant of record for Pro purchases and handles payment separately. See the <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ">Amazon Privacy Notice</a> and <a href="https://polar.sh/legal/privacy-policy">Polar Privacy Policy</a>.</p>
+
+    <h2>How to remove data</h2>
+    <p>Remove KDP Pulse from Chrome to clear the extension’s local storage. Delete any CSV files separately. Removing the extension does not cancel your purchase or release a Polar activation. You can manage available device slots in the Polar customer portal if enabled for your license.</p>
+    <p>For support or privacy questions, email <a href="mailto:kdppulse@gmail.com">kdppulse@gmail.com</a>.</p>
+    <a href="index.html">Back to KDP Pulse</a>
+  </main>
+  <footer class="wrap">
+    <small>KDP Pulse is an independent tool. Amazon does not sponsor or endorse it.</small>
+    <a href="privacy.html">Privacy policy</a>
+  </footer>
+</body>
+</html>
