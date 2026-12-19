@@ -5,89 +5,199 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/sourcesans3-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
-  <title>KDP Pulse · Amazon book and keyword research for Chrome</title>
-  <meta name="description" content="Compare book sales ranks, estimate royalties and explore keywords on Amazon.com. Start free or unlock Pro for $39 once.">
+  <title>KDP Pulse · Amazon KDP research for Chrome</title>
+  <meta name="description" content="KDP Pulse overlays BSR, estimated sales, and royalties on Amazon.com book search, then scores the niche in Chrome’s side panel. Free to install. Pro is $39 once.">
+  <meta property="og:title" content="KDP Pulse · Amazon KDP research for Chrome">
+  <meta property="og:description" content="Inline BSR, sales estimates, niche score, and a KDP royalty calculator for US Amazon book search. Free on the Chrome Web Store.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://cedarline-software.github.io/kdp-pulse/">
+  <meta property="og:image" content="https://cedarline-software.github.io/kdp-pulse/assets/kdp-pulse-1-inline-bsr.png">
 </head>
 <body>
-  <header class="wrap">
-    <a class="brand" href="index.html"><img src="icon.svg" width="36" height="36" alt=""> KDP Pulse</a>
-    <nav aria-label="Main">
-      <a href="index.html#plans">Pricing</a>
-      <a href="privacy.html">Privacy</a>
-    </nav>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img src="icon.svg" width="32" height="32" alt="">
+        <span>KDP Pulse</span>
+      </a>
+      <nav aria-label="Main">
+        <a href="index.html#product">Product</a>
+        <a href="index.html#plans">Pricing</a>
+        <a href="privacy.html">Privacy</a>
+        <a class="button button-small" href="https://chromewebstore.google.com/detail/ciokifghbflnnbpcihjemojdokoeckck" target="_blank" rel="noopener noreferrer">Install for Chrome</a>
+      </nav>
+    </div>
   </header>
-  <main>
-    <section class="wrap hero">
-      <div>
-        <p class="eyebrow">Chrome extension for US self-publishers</p>
-        <h1>See how books <em>stack up.</em></h1>
-        <p class="intro">Compare sales ranks and prices right in Amazon search results. Try a different page count or list price to see what you could earn per copy.</p>
-        <a class="button" href="#plans">Compare Free and Pro <span aria-hidden="true">↓</span></a>
-      </div>
-      <figure>
-        <figcaption><span>Example search</span> <strong>backyard birding</strong></figcaption>
-        <div class="book">
-          <svg viewBox="0 0 100 144" role="img" aria-label="Illustrated field guide cover with a bird on a branch">
-            <rect width="100" height="144" fill="#393934"/>
-            <rect x="4.5" y="4.5" width="91" height="135" fill="none" stroke="#77776D" stroke-width=".7"/>
-            <circle cx="50" cy="73" r="38" fill="#C5C1B1"/>
-            <path d="M0 131L100 87v6L0 138z" fill="#272724"/>
-            <path d="M57 108v-13m7 10V95" stroke="#272724" stroke-width="3"/>
-            <path d="M83 56l13 5-13 5z" fill="#272724"/>
-            <path d="M9 119L56 55a14 14 0 0128 4c0 27-13 46-36 41z" fill="#F7F7F5"/>
-            <path d="M9 119L56 55a14 14 0 0128 4H61c6 30-19 46-52 60" fill="#272724"/>
-            <path d="M60 66Q67 89 27 98L47 71z" fill="#96968A"/>
-            <circle cx="74" cy="54" r="2.5" fill="#F7F7F5"/>
-            <text x="50" y="21" text-anchor="middle" fill="#fff" font-family="Georgia, serif" font-size="11">FIELD NOTES</text>
-          </svg>
-          <div>
-            <strong>Backyard Birding Field Notes</strong>
-            <p>Paperback · $12.99</p>
-            <p>128 pages · Indie</p>
-          </div>
+
+  <main id="main">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="kicker">Chrome extension · Version 1.0.0 · Cedarline Software</p>
+        <h1>Read an Amazon book search the way a publisher does.</h1>
+        <p class="lede">KDP Pulse adds Best Seller Rank, estimated monthly sales, and royalty figures to US Amazon search results, then summarizes the niche in Chrome’s side panel.</p>
+        <div class="hero-actions">
+          <a class="button" href="https://chromewebstore.google.com/detail/ciokifghbflnnbpcihjemojdokoeckck" target="_blank" rel="noopener noreferrer">Install free from Chrome Web Store</a>
+          <a class="text-link" href="#plans">Compare Free and Pro</a>
         </div>
-        <dl>
-          <div><dt>Books BSR</dt><dd>#50,000</dd></div>
-          <div><dt>Est. sales / mo</dt><dd>75</dd></div>
-          <div><dt>Est. royalty / copy</dt><dd>$5.26</dd></div>
-        </dl>
+        <ul class="facts">
+          <li>Free on the Chrome Web Store</li>
+          <li>Works on amazon.com Books and Kindle Store</li>
+          <li>No account required</li>
+          <li>Pro is $39 once</li>
+        </ul>
+      </div>
+      <figure class="hero-shot">
+        <img src="assets/kdp-pulse-1-inline-bsr.png" width="1280" height="800" alt="KDP Pulse overlaying BSR and estimated sales on Amazon search results, with the side panel open.">
+        <figcaption>KDP Pulse running on an amazon.com search for “word search for seniors.”</figcaption>
       </figure>
     </section>
-    <section id="plans">
+
+    <section id="product" class="product">
       <div class="wrap">
-        <p class="eyebrow">Plans</p>
-        <h2>Start with ten books per search.</h2>
+        <div class="section-head">
+          <p class="kicker">The extension on Amazon</p>
+          <h2>Real screens from KDP Pulse on a live search page.</h2>
+          <p>These captures show the extension running on amazon.com for the query “word search for seniors.” Overlays sit on the results. The side panel holds the niche summary, filters, and royalty calculator.</p>
+        </div>
+
+        <div class="showcase">
+          <input class="shot-input" type="radio" name="shot" id="shot-bsr" checked>
+          <input class="shot-input" type="radio" name="shot" id="shot-niche">
+          <input class="shot-input" type="radio" name="shot" id="shot-royalty">
+
+          <div class="shot-tabs" role="radiogroup" aria-label="Product screenshots">
+            <label for="shot-bsr">Inline BSR and sales</label>
+            <label for="shot-niche">Niche score</label>
+            <label for="shot-royalty">Royalty calculator</label>
+          </div>
+
+          <figure class="shot shot-bsr">
+            <img src="assets/kdp-pulse-1-inline-bsr.png" width="1280" height="800" alt="Amazon search results with KDP Pulse BSR badges, estimated monthly sales, and a sortable side panel table.">
+            <figcaption>
+              <strong>Inline BSR, estimated monthly sales, and KDP royalty overlays</strong>
+              <span>Badges appear on Amazon search results. The side panel lists the scanned books so you can sort price, rank, sales, and reviews without leaving the page.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot shot-niche">
+            <img src="assets/kdp-pulse-2-niche-score.png" width="1280" height="800" alt="KDP Pulse side panel showing a 0–100 niche opportunity score, demand and competition breakdown, and Indie/KDP filters.">
+            <figcaption>
+              <strong>Side Panel Niche Score, demand and competition summary, and Indie/KDP filtering</strong>
+              <span>The Page tab reports average BSR, average price, reviews, and Indie/KDP share, then breaks the 0–100 score into demand, competition, and indie share.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot shot-royalty">
+            <img src="assets/kdp-pulse-3-royalty-calc.png" width="1280" height="800" alt="KDP Pulse Royalty Calculator in the Chrome side panel, showing paperback list price, print cost, net royalty, and margin.">
+            <figcaption>
+              <strong>Built-in KDP Paperback and Kindle Royalty Calculator</strong>
+              <span>Estimate US paperback royalties at the 50% and 60% tiers, or Kindle eBook print costs, net royalty, and margin, beside the Amazon results you are already reading.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="capabilities wrap" aria-labelledby="capabilities-title">
+      <div class="section-head">
+        <p class="kicker">What it does</p>
+        <h2 id="capabilities-title">Three tools, kept on the page you are already using.</h2>
+      </div>
+      <ol class="capability-list">
+        <li>
+          <span class="num">01</span>
+          <h3>Search-result overlays</h3>
+          <p>On each Amazon.com Books or Kindle Store search, KDP Pulse reads the visible listings and adds BSR, estimated sales, and royalty figures to the cards. Free covers 10 cards per page.</p>
+        </li>
+        <li>
+          <span class="num">02</span>
+          <h3>Niche score in the side panel</h3>
+          <p>The side panel scores the current result set from 0 to 100 and shows the demand, competition, and Indie/KDP share behind that number. Filters help you isolate indie titles, lighter review counts, and newer books.</p>
+        </li>
+        <li>
+          <span class="num">03</span>
+          <h3>Royalty calculator</h3>
+          <p>Enter a list price and page count to estimate US paperback or Kindle royalty. The calculator uses Amazon.com paperback rates: 50% through $9.98, 60% from $9.99, less printing costs.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="plans" class="plans-section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Pricing</p>
+          <h2>Start free. Unlock the rest of the page for $39 once.</h2>
+          <p>Free is enough to scan a search and check royalties. Pro removes the 10-card limit and adds keyword research plus CSV export. There is no monthly subscription.</p>
+        </div>
+
         <div class="plans">
-          <article>
-            <h3><span class="plan-name">Free</span> <span class="plan-price">$0</span></h3>
-            <p>Check the first ten organic book listings each time you search the US Books or Kindle Store on Amazon.com.</p>
+          <article class="plan">
+            <header>
+              <h3>Free</h3>
+              <p class="price">$0</p>
+            </header>
+            <p class="plan-lead">Install from the Chrome Web Store. No account required.</p>
             <ul>
-              <li>See Best Seller Rank (BSR), format, price and publication date when available.</li>
-              <li>Estimate paperback or Kindle royalties in the Chrome side panel.</li>
+              <li>Inline BSR, estimated sales, and royalty overlays on 10 cards per Amazon search page</li>
+              <li>Side Panel Niche Score</li>
+              <li>Built-in KDP Royalty Calculator</li>
             </ul>
+            <a class="button" href="https://chromewebstore.google.com/detail/ciokifghbflnnbpcihjemojdokoeckck" target="_blank" rel="noopener noreferrer">Install free from Chrome Web Store</a>
           </article>
-          <article class="plan-pro">
-            <h3><span class="plan-name">Pro</span> <span class="plan-price">$39 <small>once</small></span></h3>
-            <p>Compare every organic book on the page and take your research into a spreadsheet.</p>
+
+          <article class="plan plan-pro">
+            <header>
+              <h3>Pro</h3>
+              <p class="price">$39 <small>once</small></p>
+            </header>
+            <p class="plan-lead">One payment through Polar. No monthly subscription. Up to 3 device activations.</p>
             <ul>
-              <li>See estimated sales and royalties, reviews and indie publishers.</li>
-              <li>Check how demand, competition and indie share affect the niche score.</li>
-              <li>Explore A–Z suggestions and export books or keywords to CSV.</li>
+              <li>Unlimited cards per page</li>
+              <li>A–Z Keyword Explorer</li>
+              <li>CSV export</li>
             </ul>
-            <p><a class="button" href="https://buy.polar.sh/polar_cl_b559qedBE4dpci1389lyz1gyTNNa1V8MQibn72w5lOn" target="_blank" rel="noopener noreferrer">Upgrade &middot; $39</a></p>
+            <a class="button button-pro" href="https://buy.polar.sh/polar_cl_b559qedBE4dpci1389lyz1gyTNNa1V8MQibn72w5lOn" target="_blank" rel="noopener noreferrer">Upgrade to Pro · $39</a>
           </article>
         </div>
-        <p class="note">Polar is the merchant of record for Pro purchases.</p>
-        <p class="note">Already have a Pro key? Open KDP Pulse in Chrome, choose <b>Enter key</b> and paste your key from Polar.</p>
-        <p class="note">Figures are estimates. Actual sales, printing costs and royalties vary. Check your final royalty in KDP before setting a price.</p>
+
+        <div class="plan-notes">
+          <p>Polar is the merchant of record for Pro purchases. After checkout, open KDP Pulse in Chrome, choose <strong>Enter key</strong>, and paste the license key from Polar.</p>
+          <p>Sales and royalty figures are estimates. Printing costs, page count, and actual KDP royalties vary. Confirm the final royalty in KDP before you set a price.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="wrap closing-inner">
+        <div>
+          <p class="kicker kicker-on-ink">KDP Pulse 1.0.0</p>
+          <h2>Install the free extension, then search Amazon as usual.</h2>
+          <p>KDP Pulse is published by Cedarline Software. Questions go to <a href="mailto:kdppulse@gmail.com">kdppulse@gmail.com</a>.</p>
+        </div>
+        <a class="button button-on-ink" href="https://chromewebstore.google.com/detail/ciokifghbflnnbpcihjemojdokoeckck" target="_blank" rel="noopener noreferrer">Install free from Chrome Web Store</a>
       </div>
     </section>
   </main>
-  <footer class="wrap">
-    <small>KDP Pulse is an independent tool. Amazon does not sponsor or endorse it.</small>
-    <a href="mailto:kdppulse@gmail.com">kdppulse@gmail.com</a>
-    <a href="privacy.html">Privacy policy</a>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+          <img src="icon.svg" width="28" height="28" alt="">
+          <span>KDP Pulse</span>
+        </a>
+        <p>Cedarline Software · <a href="mailto:kdppulse@gmail.com">kdppulse@gmail.com</a></p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="https://chromewebstore.google.com/detail/ciokifghbflnnbpcihjemojdokoeckck" target="_blank" rel="noopener noreferrer">Chrome Web Store</a>
+        <a href="privacy.html">Privacy policy</a>
+      </nav>
+      <p class="disclaimer">Sales and royalty figures are estimates for informational research. KDP Pulse is an independent tool by Cedarline Software, not affiliated with Amazon.com, Inc. or Kindle Direct Publishing.</p>
+    </div>
   </footer>
 </body>
 </html>

@@ -5,22 +5,32 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/sourcesans3-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
   <title>Privacy policy · KDP Pulse</title>
   <meta name="description" content="What KDP Pulse stores on your device, what it sends to Amazon and Polar, and how to remove your data.">
 </head>
 <body>
-  <header class="wrap">
-    <a class="brand" href="index.html"><img src="icon.svg" width="36" height="36" alt=""> KDP Pulse</a>
-    <nav aria-label="Main">
-      <a href="index.html#plans">Pricing</a>
-      <a href="privacy.html">Privacy</a>
-    </nav>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img src="icon.svg" width="32" height="32" alt="">
+        <span>KDP Pulse</span>
+      </a>
+      <nav aria-label="Main">
+        <a href="index.html#product">Product</a>
+        <a href="index.html#plans">Pricing</a>
+        <a href="privacy.html">Privacy</a>
+        <a class="button button-small" href="https://chromewebstore.google.com/detail/ciokifghbflnnbpcihjemojdokoeckck" target="_blank" rel="noopener noreferrer">Install for Chrome</a>
+      </nav>
+    </div>
   </header>
-  <main class="policy wrap">
-    <p class="eyebrow">KDP Pulse · Version 1.0.0</p>
+  <main id="main" class="policy wrap">
+    <p class="kicker">KDP Pulse · Version 1.0.0</p>
     <h1>Privacy policy</h1>
-    <p class="intro">KDP Pulse processes book research in your browser. KDP Pulse has no analytics, advertising trackers or developer-operated data server. We do not sell your data.</p>
+    <p class="lede">KDP Pulse processes book research in your browser. KDP Pulse has no analytics, advertising trackers or developer-operated data server. We do not sell your data.</p>
 
     <h2>What the extension reads</h2>
     <p>On supported Amazon.com search pages, KDP Pulse reads the current query and visible listing information, such as titles, prices, book identifiers and review counts. It uses these details to show badges, calculate estimates and summarize the results. It does not read your order history or sign-in credentials.</p>
@@ -39,11 +49,23 @@
     <h2>How to remove data</h2>
     <p>Remove KDP Pulse from Chrome to clear the extension’s local storage. Delete any CSV files separately. Removing the extension does not cancel your purchase or release a Polar activation. You can manage available device slots in the Polar customer portal if enabled for your license.</p>
     <p>For support or privacy questions, email <a href="mailto:kdppulse@gmail.com">kdppulse@gmail.com</a>.</p>
-    <a href="index.html">Back to KDP Pulse</a>
+    <a class="back" href="index.html">Back to KDP Pulse</a>
   </main>
-  <footer class="wrap">
-    <small>KDP Pulse is an independent tool. Amazon does not sponsor or endorse it.</small>
-    <a href="privacy.html">Privacy policy</a>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+          <img src="icon.svg" width="28" height="28" alt="">
+          <span>KDP Pulse</span>
+        </a>
+        <p>Cedarline Software · <a href="mailto:kdppulse@gmail.com">kdppulse@gmail.com</a></p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="https://chromewebstore.google.com/detail/ciokifghbflnnbpcihjemojdokoeckck" target="_blank" rel="noopener noreferrer">Chrome Web Store</a>
+        <a href="privacy.html">Privacy policy</a>
+      </nav>
+      <p class="disclaimer">Sales and royalty figures are estimates for informational research. KDP Pulse is an independent tool by Cedarline Software, not affiliated with Amazon.com, Inc. or Kindle Direct Publishing.</p>
+    </div>
   </footer>
 </body>
 </html>
