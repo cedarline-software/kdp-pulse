@@ -1,0 +1,136 @@
+:root {
+  color-scheme: light;
+  --page: #F7F7F5;
+  --card: #FFFFFF;
+  --line: #E2E2DD;
+  --ink: #141413;
+  --muted: #595953;
+  --amber: #D97706;
+  --display: Georgia, "Times New Roman", serif;
+  font: 100%/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: var(--page);
+}
+
+* { box-sizing: border-box; }
+body, h1, h2, h3, figure, dl, dd { margin: 0; }
+body { background: var(--page); }
+.wrap { width: min(72rem, calc(100% - clamp(2rem, 9vw, 9rem))); margin-inline: auto; }
+a { color: var(--ink); text-underline-offset: .22em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+header, footer, nav, .brand { display: flex; align-items: center; }
+header, footer { justify-content: space-between; flex-wrap: wrap; gap: .75rem 1.5rem; }
+header { min-height: 5rem; border-bottom: 1px solid var(--line); padding-block: .75rem; }
+.brand, nav a { color: var(--ink); text-decoration: none; }
+.brand { gap: .6rem; font-size: 1.13rem; line-height: 1; letter-spacing: -.045em; font-weight: 700; }
+.brand img { width: 2rem; height: 2rem; }
+nav { gap: clamp(1rem, 2.5vw, 2rem); }
+nav a { display: inline-flex; align-items: center; min-height: 2.75rem; font-size: .9rem; font-weight: 550; }
+nav a:hover { text-decoration: underline; }
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .92fr);
+  gap: clamp(2rem, 6vw, 5.75rem);
+  align-items: center;
+  padding-block: clamp(4rem, 8vw, 7rem);
+}
+.eyebrow, figcaption > span {
+  color: var(--muted);
+  font-weight: 650;
+  text-transform: uppercase;
+  font-size: .7rem;
+  letter-spacing: .13em;
+  line-height: 1.5;
+}
+.eyebrow { margin: 0 0 1.35rem; }
+h1, h2 { font-family: var(--display); font-weight: 400; }
+h1 {
+  font-size: clamp(3.25rem, 6.5vw, 5.85rem);
+  line-height: .99;
+  letter-spacing: -.06em;
+}
+.hero h1 em { display: block; font-weight: inherit; }
+.intro { max-width: 44ch; margin: 1.5rem 0 1.9rem; color: var(--muted); font-size: clamp(1.02rem, 1.35vw, 1.17rem); }
+.button {
+  display: inline-flex; align-items: center; gap: 1.1rem;
+  padding: .78rem 1.05rem; min-height: 2.8rem;
+  font-size: .9rem; font-weight: 600; line-height: 1.35;
+  color: var(--card); background: var(--ink); border: 1px solid var(--ink);
+  border-radius: .45rem; text-decoration: none;
+}
+.button:hover { background: #30302D; }
+.button span { font-size: 1.12rem; line-height: 1; }
+
+figure, .plans article {
+  min-width: 0; border: 1px solid var(--line); border-radius: .75rem; background: var(--card);
+}
+figure { padding-inline: clamp(1.1rem, 2.4vw, 2rem); }
+figcaption {
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap;
+  gap: .4rem .85rem; padding-block: 1rem; border-bottom: 1px solid var(--line);
+}
+figcaption strong { font-size: .9rem; font-weight: 600; }
+.book {
+  display: flex; gap: clamp(1rem, 2.2vw, 1.75rem); align-items: center;
+  padding-block: clamp(1.4rem, 3.3vw, 2.75rem);
+}
+.book svg { display: block; flex: none; width: clamp(4.4rem, 8vw, 6.75rem); height: auto; }
+.book strong { display: block; max-width: 13ch; font: 400 clamp(1.4rem, 2.4vw, 2.05rem)/1.08 var(--display); letter-spacing: -.04em; }
+.book p { margin: .22rem 0 0; color: var(--muted); line-height: 1.45; font-size: .87rem; }
+.book strong + p { margin-top: .65rem; }
+dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); padding-block: 1.2rem; }
+dl div { min-width: 0; }
+dl div + div { border-left: 1px solid var(--line); padding-left: clamp(.55rem, 1.4vw, 1.25rem); }
+dt { color: var(--muted); font-size: .75rem; line-height: 1.35; }
+dd { margin-top: .35rem; font-size: clamp(1.1rem, 1.8vw, 1.5rem); font-weight: 650; letter-spacing: -.045em; line-height: 1.2; }
+.book p, dd, .plan-price { font-variant-numeric: lining-nums tabular-nums; }
+
+#plans > .wrap { border-top: 1px solid var(--line); padding-block: clamp(2.6rem, 5.3vw, 4.75rem); }
+#plans .eyebrow { margin-bottom: .7rem; }
+h2 { font-size: clamp(2.3rem, 4.2vw, 3.7rem); line-height: 1.05; letter-spacing: -.05em; text-wrap: balance; }
+.plans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; margin: 2rem 0 1.4rem; }
+.plans article { padding: clamp(1.25rem, 2.5vw, 2rem); }
+.plans h3 {
+  display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap;
+  gap: .5rem 1rem; padding-bottom: 1.05rem; border-bottom: 1px solid var(--line);
+  font-size: 1.3rem; line-height: 1.2; font-weight: 650; letter-spacing: -.035em;
+}
+.plan-name { display: inline-flex; align-items: center; gap: .5rem; }
+.plan-pro .plan-name::before { content: ""; width: .5rem; height: .5rem; border-radius: 50%; background: var(--amber); }
+.plan-price { font-size: 1.8rem; line-height: 1; letter-spacing: -.055em; }
+.plan-price small { color: var(--muted); font-size: .78rem; font-weight: 500; letter-spacing: 0; }
+.plans article p { margin: 1.1rem 0; }
+.plans ul { margin: 0; padding-left: 1rem; list-style-type: disc; }
+.plans li { padding-left: .2rem; margin: .65rem 0 0; font-size: .92rem; color: var(--muted); }
+.plans li::marker { font-size: .72em; }
+.note, footer { color: var(--muted); font-size: .86rem; }
+.note { margin: .45rem 0 0; }
+footer { padding-block: 1.35rem; border-top: 1px solid var(--line); }
+footer small, footer a { font-size: .83rem; }
+
+.policy { max-width: 44rem; padding-block: clamp(3rem, 6vw, 5.5rem); overflow-wrap: break-word; }
+.policy h1 { font-size: clamp(3rem, 6vw, 4.6rem); }
+.policy h2 { font-size: clamp(1.6rem, 3vw, 2rem); line-height: 1.15; margin-top: 2.2rem; }
+.policy p { line-height: 1.7; }
+.policy .intro { max-width: none; padding-bottom: 1.7rem; border-bottom: 1px solid var(--line); }
+
+@media (max-width: 760px) {
+  .hero { grid-template-columns: 1fr; gap: 2.15rem; padding-block: 3.25rem; }
+  .hero > div, .hero figure { width: 100%; max-width: 36rem; }
+  .plans { grid-template-columns: 1fr; gap: .85rem; }
+  .intro { margin-block: 1.15rem 1.5rem; }
+}
+@media (max-width: 440px) {
+  header { min-height: 4.25rem; }
+  .hero { padding-block: 2.5rem; }
+  .eyebrow { margin-bottom: 1rem; }
+  figure { padding-inline: 1rem; }
+  .book { gap: .9rem; }
+  dl { padding-block: 1rem; }
+  dt { font-size: .7rem; }
+}
+@media (forced-colors: active) {
+  .plan-pro .plan-name::before { border: 1px solid currentColor; }
+}
